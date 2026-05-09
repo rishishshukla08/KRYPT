@@ -1,0 +1,216 @@
+body {
+  margin: 0;
+  background: #000;
+  color: #00ffc8;
+  font-family: monospace;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #001a17;
+  position: fixed;
+  left: -220px;
+  top: 0;
+  transition: 0.4s ease;
+  padding: 20px;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar h2 {
+  color: #00ffc8;
+}
+
+.sidebar a {
+  display: block;
+  margin: 15px 0;
+  color: #00ffc8;
+  text-decoration: none;
+}
+
+/* PROFILE */
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #00ffc8;
+  box-shadow: 0 0 15px #00ffc8;
+}
+
+.profile h3 {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* TOPBAR */
+.topbar {
+  height: 50px;
+  background: #001a17;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.topbar button {
+  background: none;
+  border: none;
+  color: #00ffc8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* MAIN */
+.main {
+  margin-left: 0;
+  padding: 40px;
+  transition: 0.4s;
+}
+
+/* PANEL */
+.panel {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  border: 1px solid #00ffc8;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px #00ffc8;
+}
+
+/* TEXT */
+.glow {
+  font-size: 40px;
+  text-shadow: 0 0 20px #00ffc8;
+}
+
+.tagline {
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  background: black;
+  border: 1px solid #00ffc8;
+  color: #00ffc8;
+}
+
+button {
+  padding: 10px;
+  background: black;
+  border: 1px solid #00ffc8;
+  color: #00ffc8;
+  cursor: pointer;
+}
+
+/* LIST */
+li {
+  margin: 10px 0;
+}
+
+.credit {
+  margin-top: 20px;
+  font-size: 12px;
+}/* ENTRY ANIMATION */
+.panel {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* GLOW PULSE */
+.glow {
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  0% {
+    text-shadow: 0 0 10px #00ffc8;
+  }
+  100% {
+    text-shadow: 0 0 25px #00ffc8;
+  }
+}.panel {
+  animation: panelFade 0.8s ease;
+}
+
+@keyframes panelFade {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}.glow {
+  animation: glowPulse 1.8s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    text-shadow: 0 0 10px #00ffc8;
+  }
+  to {
+    text-shadow: 0 0 24px #00ffc8;
+  }
+}#bootScreen {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.boot-box {
+  width: min(90%, 700px);
+}
+
+#intro {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #7fffe7;
+  text-shadow: 0 0 8px rgba(0, 255, 200, 0.35);
+  white-space: pre-line;
+}
+
+.cursor {
+  display: inline-block;
+  margin-left: 5px;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
